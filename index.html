@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanTech Solutions | Modern IT Services & Digital Solutions</title>
+    <meta name="description" content="UrbanTech Solutions delivers innovative IT services including web development, app development, cloud solutions, and IT consulting.">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container nav">
+            <a href="#home" class="logo">
+                UrbanTech<span class="gradient-text"> Solutions</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </nav>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#home" class="nav-link" onclick="toggleMenu()">Home</a>
+            <a href="#about" class="nav-link" onclick="toggleMenu()">About</a>
+            <a href="#services" class="nav-link" onclick="toggleMenu()">Services</a>
+            <a href="#contact" class="nav-link" onclick="toggleMenu()">Contact</a>
+            <a href="#contact" class="btn btn-primary" onclick="toggleMenu()">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        
+        <!-- Floating Icons -->
+        <div class="floating-icon floating-icon-1">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+        </div>
+        <div class="floating-icon floating-icon-2">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+        </div>
+        <div class="floating-icon floating-icon-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"></path>
+            </svg>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge animate-scale-in">
+                <span class="badge-dot"></span>
+                <span>Transforming Businesses Digitally</span>
+            </div>
+            
+            <h1 class="hero-title animate-slide-up">
+                Empowering Businesses with <span class="gradient-text">Modern IT Solutions</span>
+            </h1>
+            
+            <p class="hero-subtitle animate-slide-up delay-200">
+                We build high-quality digital products and provide scalable IT services 
+                to help companies grow faster in the digital age.
+            </p>
+            
+            <div class="hero-buttons animate-slide-up delay-300">
+                <a href="#contact" class="btn btn-primary btn-glow">
+                    Get Started
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+                <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+
+            <div class="hero-stats animate-fade-in delay-500">
+                <div class="stat">
+                    <div class="stat-value gradient-text">100+</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value gradient-text">50+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value gradient-text">5+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-orb section-orb-1"></div>
+        <div class="section-orb section-orb-2"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge reveal">Who We Are</span>
+                <h2 class="section-title reveal">About <span class="gradient-text">Us</span></h2>
+                <p class="section-subtitle reveal">
+                    UrbanTech Solutions is a modern IT services company dedicated to delivering innovative,
+                    secure, and scalable digital solutions. We help startups, SMEs, and enterprises transform
+                    their business with cutting-edge technology and expert consulting.
+                </p>
+            </div>
+
+            <div class="about-boxes">
+                <div class="about-box reveal">
+                    <div class="about-box-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Website Design & Development</h3>
+                    <div class="about-box-line"></div>
+                </div>
+                <div class="about-box reveal delay-100">
+                    <div class="about-box-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Software Development</h3>
+                    <div class="about-box-line"></div>
+                </div>
+                <div class="about-box reveal delay-200">
+                    <div class="about-box-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Cloud & DevOps Services</h3>
+                    <div class="about-box-line"></div>
+                </div>
+                <div class="about-box reveal delay-300">
+                    <div class="about-box-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>IT Consulting</h3>
+                    <div class="about-box-line"></div>
+                </div>
+            </div>
+
+            <div class="mission-card reveal">
+                <div class="mission-orb"></div>
+                <div class="mission-content">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To empower businesses with innovative technology solutions that drive growth, 
+                        enhance efficiency, and create lasting value. We believe in building partnerships 
+                        that transform ideas into reality.
+                    </p>
+                    <div class="mission-footer">
+                        <div class="mission-line"></div>
+                        <span>Since 2020</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="services-pattern"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge reveal">What We Offer</span>
+                <h2 class="section-title reveal">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle reveal">
+                    Comprehensive IT solutions designed to accelerate your business growth 
+                    and keep you ahead of the competition.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-card-hover"></div>
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <div class="service-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Responsive, SEO-friendly, and high-performance websites built to grow your brand and convert visitors into customers.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Custom Design</span>
+                        <span class="service-tag">SEO Optimized</span>
+                        <span class="service-tag">Fast Loading</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal delay-100">
+                    <div class="service-card-hover"></div>
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <div class="service-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>App Development</h3>
+                    <p>User-friendly, modern mobile apps tailored to your business requirements with seamless user experiences.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">iOS & Android</span>
+                        <span class="service-tag">Cross-Platform</span>
+                        <span class="service-tag">Native Performance</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal delay-200">
+                    <div class="service-card-hover"></div>
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                                <path d="M12 12v4"></path>
+                                <path d="M12 8h.01"></path>
+                            </svg>
+                        </div>
+                        <div class="service-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Secure cloud setup, deployment, optimization, and automation to scale your infrastructure effortlessly.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">AWS & Azure</span>
+                        <span class="service-tag">Auto Scaling</span>
+                        <span class="service-tag">24/7 Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal delay-300">
+                    <div class="service-card-hover"></div>
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <div class="service-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>IT Consulting</h3>
+                    <p>Expert guidance to help businesses adopt the right technologies and make informed digital decisions.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Tech Strategy</span>
+                        <span class="service-tag">Digital Transform</span>
+                        <span class="service-tag">Process Optimization</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-orb section-orb-1"></div>
+        <div class="section-orb section-orb-3"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge reveal">Get In Touch</span>
+                <h2 class="section-title reveal">Contact <span class="gradient-text">Us</span></h2>
+                <p class="section-subtitle reveal">
+                    Ready to transform your business? Let's discuss how we can help you achieve your goals.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-wrapper reveal">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-info-items">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="info-label">Address</p>
+                                    <p class="info-value">Hyderabad, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="info-label">Phone</p>
+                                    <p class="info-value">+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="info-label">Email</p>
+                                    <p class="info-value">info@urbantechsolutions.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-hours-card">
+                        <h4>Business Hours</h4>
+                        <div class="hours-item">
+                            <span>Monday - Friday</span>
+                            <span class="hours-value">9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Saturday</span>
+                            <span class="hours-value">10:00 AM - 4:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Sunday</span>
+                            <span class="hours-closed">Closed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card reveal delay-200">
+                    <h3>Send us a Message</h3>
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2 class="logo">UrbanTech<span class="gradient-text"> Solutions</span></h2>
+                    <p>Empowering businesses with modern IT solutions</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copyright">
+                <p>© 2025 UrbanTech Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll reveal animation
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 100;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        // Header scroll effect
+        function handleScroll() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            reveal();
+        }
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            mobileNav.classList.toggle('active');
+        }
+
+        // Form submit
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            e.target.reset();
+        }
+
+        window.addEventListener('scroll', handleScroll);
+        window.addEventListener('load', reveal);
+    </script>
+
+</body>
+</html>
